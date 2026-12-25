@@ -103,7 +103,7 @@ For comparison stars, `err_tot` is the quadrature sum of the nominal uncertainty
 
 ## Example notebook
 
-[`PyTICS_Example_Use.ipynb`](PyTICS_Example_Use.ipynb) applies PyTICS to *u*-band observations of NGC 3783 from ten LCO 1-m telescopes, as described in the paper. It also covers colour corrections. The notebook additionally requires [`arx`](https://github.com/Alymantara/arx) and `linmix`.
+The example code above is sufficient to run PyTICS on your data. A more thorough example in [`PyTICS_Example_Use.ipynb`](PyTICS_Example_Use.ipynb) applies PyTICS to *u*-band observations of NGC 3783 from ten LCO 1-m telescopes, as described in the paper. It also covers colour corrections. The notebook additionally requires [`arx`](https://github.com/Alymantara/arx) and `linmix`.
 
 ## Colour corrections
 
