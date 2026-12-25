@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PyTICS"
+version = "0.1.0"
+description = "Intercalibration of multi-telescope photometric light curves using comparison stars"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Roberta Vieliute", email = "rv40@st-andrews.ac.uk" }]
+keywords = ["astronomy", "photometry", "calibration", "light curves", "AGN", "reverberation mapping"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "numba",
+    "tqdm",
+    "astropy",
+]
+
+[project.urls]
+Repository = "https://github.com/Astroberta/PyTICS"
+Paper = "https://doi.org/10.1093/rasti/rzaf021"
+
+[tool.setuptools]
+packages = ["PyTICS"]
