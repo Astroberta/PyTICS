@@ -1,6 +1,6 @@
 # PyTICS
 
-**Intercalibration of photometric light curves from multiple telescopes, using comparison stars.**
+**Intercalibration of photometric light curves using comparison stars.**
 
 [![DOI](https://img.shields.io/badge/DOI-10.1093%2Frasti%2Frzaf021-blue)](https://doi.org/10.1093/rasti/rzaf021)
 [![arXiv](https://img.shields.io/badge/arXiv-2505.23328-b31b1b)](https://arxiv.org/abs/2505.23328)
