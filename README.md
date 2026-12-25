@@ -61,30 +61,30 @@ This example uses Las Cumbres Observatory (LCO) data for NGC 3783. Replace the f
 import pandas as pd
 import PyTICS
 
-# Load your photometry
+#Load your photometric data, in my case I've stored it as a pickle file
 df = pd.read_pickle("lco_latest_stan.pkl")
 
-# Arrange the data in the required order
+#Arrange the data in the required order
 data = [
-    df.MJD.values,       # date
-    df.Filter.values,    # filter
-    df.id_apass.values,  # star ID
-    df.mag_aper.values,  # instrumental magnitude
-    df.err_aper.values,  # instrumental magnitude error
-    df.telid.values,     # telescope ID
-]
+    df.MJD.values,       #Date
+    df.Filter.values,    #Filter
+    df.id_apass.values,  #Star ID
+    df.mag_aper.values,  #Instrumental magnitude
+    df.err_aper.values,  #Instrumental magnitude error
+    df.telid.values,     #Telescope ID
+    ]
 
-filters = ["up", "B", "V"]            # filters to calibrate
-telescopes = pd.unique(df.telid)      # list of telescopes, even if there is only one
-target_id = 2387                      # star ID of your target
+filters = ["up", "B", "V"]            #Filters to calibrate
+telescopes = pd.unique(df.telid)      #List of telescopes (even if there is only one)
+target_id = 2387                      #ID of your target
 
-# Calibrate the comparison stars
+#Calibrate the comparison stars first
 cal = PyTICS.PyTICS(data, telescopes, filters, verbose=True,
                     objname="NGC3783", AGN_ID=target_id)
-cal.max_loops = 100                   # maximum number of iterations
+cal.max_loops = 100                   #Maximum number of iterations
 cal.CalibrateUpdate_New()
 
-# Calibrate the target in a given filter
+#Calibrate the target in a given filter
 light_curve = cal.filters["up"].AGN_LC()
 ```
 
