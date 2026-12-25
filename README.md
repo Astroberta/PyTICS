@@ -36,8 +36,6 @@ cd PyTICS
 pip install .
 ```
 
-> **Note:** The package is still being generalised. For now, the [example notebook](#example-notebook) is the recommended way to run PyTICS.
-
 ## Input data
 
 PyTICS takes a list of six arrays of equal length, in this order:
